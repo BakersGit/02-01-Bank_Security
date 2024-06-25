@@ -15,7 +15,7 @@ import Foundation
 
 import Foundation
 
-/* Nutzerprofil */
+/* Aufgabe 1 - Nutzerprofil */
 
 let firstName: String = "Beate"
 var lastName: String = "Beispiel"
@@ -27,7 +27,7 @@ var houseNumber: UInt = 123
 var eMail: String = "beate.beispiel@example.de"
 var phoneNumber: String = "+49123456789"
 
-/* Kontodaten */
+/* Aufgabe 2 - Kontodaten */
 
 var nameOfInstitution: String = "BeispielBank Deutschland"
 var locationOfInstitution: String = "Berlin"
@@ -37,4 +37,8 @@ var pinCode: UInt = 1234
 var accountFrozen: Bool = false
 var accountBalance: Double = 1530.40
 
-/* Metadaten speichern*/
+/* Aufgabe 3 - Metadaten speichern */
+
+let userID: UInt = 12345678912345678912
+var creditRating: UInt = 750
+var amountOfLastDebit: Double = -100.00

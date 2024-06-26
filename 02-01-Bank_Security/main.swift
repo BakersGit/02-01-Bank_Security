@@ -8,3 +8,77 @@
 import Foundation
 
 
+
+// 3.1 Kontoberechnung
+
+print(accountBalance)
+
+accountBalance += 250
+
+print(accountBalance)
+
+accountBalance -= 120
+
+print(accountBalance)
+
+accountBalance = 1660.4
+
+accountBalance /= 2
+
+print(accountBalance)
+
+accountBalance = 830.2
+
+var ageHalf: UInt = age%2
+
+print("Rest: \(ageHalf)")
+
+
+// 3.2 Daten Konvertieren
+
+var amountInt: Int = 500
+
+var amountDouble: Double = Double(amountInt)
+
+var balanceInCents: Int = Int(accountBalance*100)
+
+var accountNumberString: String = String(accountNumber)
+
+// 3.3 Daten  Gruppieren
+
+var information: ( Int, Double, String) = (accountNumber, accountBalance, lastName)
+
+print("Account Number: \(information.0)")
+print("Balance: \(information.1)")
+print("User Name: \(information.2)")
+
+information.1 = 2000.00
+
+print("tuple Neu: \(information)")
+
+// 3.4 Kontogebühren & Zinsen
+
+accountBalance += 5.00
+
+print("Balance: \(accountBalance)")
+
+var interestRate: Double = 0.05
+
+var interestAmount: Double = accountBalance * interestRate
+
+print("Interest Amount Total: \(interestAmount)")
+
+accountBalance += interestAmount
+
+print("Balance New: \(accountBalance)")
+
+// Kreditrahmen
+
+var creditCardLimit: Int = 1000
+var creditUsed: Double = 123.45e
+
+var creditLeft: Double = creditUsed / Double(creditCardLimit) * 100
+
+var creditForm: String = String(format:"%.2f", creditUsed)
+
+print("Credit Used: \(creditForm)")

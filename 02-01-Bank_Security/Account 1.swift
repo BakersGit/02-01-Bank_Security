@@ -11,9 +11,6 @@ import Foundation
 //  02-01-BankSecurity
 //
 //  Created by Kai Becker on 24.06.24.
-//
-
-import Foundation
 
 /* Aufgabe 1 - Nutzerprofil */
 
@@ -42,3 +39,7 @@ var accountBalance: Double = 1530.40
 let userID: UInt = 12345678912345678912
 var creditRating: UInt = 750
 var amountOfLastDebit: Double = -100.00
+
+// Bonus 1
+
+let bankID = UUID ()

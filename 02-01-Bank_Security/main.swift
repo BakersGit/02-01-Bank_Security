@@ -97,7 +97,15 @@ print(enCryptedMessage)
 // Aufgabe 4.4
 
 
-// Aufgabe 4.4.1 
+// Aufgabe 4.4.1
 var checkEncryptedMessage = enCryptedMessage[enCryptedMessage.startIndex]
 
 print(checkEncryptedMessage)
+
+// Aufgabe 4.4.1.2
+
+print(enCryptedMessage.count)
+
+// Aufgane  4.4.1.3
+
+

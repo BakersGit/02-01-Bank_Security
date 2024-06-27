@@ -111,3 +111,33 @@ print("Anzahl der Buchstaben: \(enCryptedMessage.count)")
 print(enCryptedMessage.replacing(nameOfInstitution, with: "TestTest"))
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

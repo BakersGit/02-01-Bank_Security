@@ -94,5 +94,10 @@ var enCryptedMessage: String = (accountBeate.replacing("👻",with: "i").replaci
 
 print(enCryptedMessage)
 
+// Aufgabe 4.4
 
 
+// Aufgabe 4.4.1 
+var checkEncryptedMessage = enCryptedMessage[enCryptedMessage.startIndex]
+
+print(checkEncryptedMessage)

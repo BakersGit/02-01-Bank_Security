@@ -75,10 +75,24 @@ print("Balance New: \(accountBalance)")
 // Kreditrahmen
 
 var creditCardLimit: Int = 1000
-var creditUsed: Double = 123.45e
+var creditUsed: Double = 123.45
 
 var creditLeft: Double = creditUsed / Double(creditCardLimit) * 100
 
 var creditForm: String = String(format:"%.2f", creditUsed)
 
 print("Credit Used: \(creditForm)")
+
+
+// Aufgabe 4.2 + 4.3
+
+var cryptedMessage: String = (accountBeate.replacing("i",with: "👻").replacing("e",with: "🥸").replacing("a",with: "🕵️").replacing("s", with: "💻").replacing("o", with: "🐫").replacing("1", with: "🤔"))
+
+print(cryptedMessage)
+
+var enCryptedMessage: String = (accountBeate.replacing("👻",with: "i").replacing("🥸",with: "e").replacing("🕵️",with: "e").replacing("💻", with: "x").replacing("🐫", with: "o").replacing("🤔", with: "1"))
+
+print(enCryptedMessage)
+
+
+

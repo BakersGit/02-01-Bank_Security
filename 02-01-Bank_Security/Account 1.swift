@@ -47,6 +47,8 @@ let bankID = UUID ()
 
 // Aufgabe 4.1
 
+// Aufgabe 4.1.1
+
 var Currency: String = "€"
 var amountIn€: Double = 500
 
@@ -55,7 +57,7 @@ Action: Transfer
 Encrypted: No
 """
 
-// Aufgabe 2
+// Aufgabe 4.1.2
 
 var accountBeate = """
 Name: \(lastName)
@@ -71,8 +73,11 @@ here is my contribution to the adventure fund,
 so that we can create an unforgetable experience!
 """
 
-// Aufgabe 3
+// Aufgabe 4.1.3
 
 var messageCombined = Header + accountBeate
 
-d
+
+// Aufgabe 4.2
+
+

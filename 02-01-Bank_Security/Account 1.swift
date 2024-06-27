@@ -24,6 +24,7 @@ var houseNumber: UInt = 123
 var eMail: String = "beate.beispiel@example.de"
 var phoneNumber: String = "+49123456789"
 
+
 /* Aufgabe 2 - Kontodaten */
 
 var nameOfInstitution: String = "BeispielBank Deutschland"
@@ -43,3 +44,35 @@ var amountOfLastDebit: Double = -100.00
 // Bonus 1
 
 let bankID = UUID ()
+
+// Aufgabe 4.1
+
+var Currency: String = "€"
+var amountIn€: Double = 500
+
+var Header: String = """
+Action: Transfer
+Encrypted: No
+"""
+
+// Aufgabe 2
+
+var accountBeate = """
+Name: \(lastName)
+
+Bank: \(nameOfInstitution),\(locationOfInstitution)
+BankID: \(accountNumber)
+IBAN: \(ibanCode)
+
+Amount: \(amountIn€)
+
+Intention: For upcoming Abroad-Traveling preperation-
+here is my contribution to the adventure fund,
+so that we can create an unforgetable experience!
+"""
+
+// Aufgabe 3
+
+var messageCombined = Header + accountBeate
+
+d

@@ -104,8 +104,10 @@ print(checkEncryptedMessage)
 
 // Aufgabe 4.4.1.2
 
-print(enCryptedMessage.count)
+print("Anzahl der Buchstaben: \(enCryptedMessage.count)")
 
-// Aufgane  4.4.1.3
+// Aufgabe  4.4.1.3
+
+print(enCryptedMessage.replacing(nameOfInstitution, with: "TestTest"))
 
 

@@ -124,9 +124,9 @@ print(enCryptedCheck)
 var wrongPassword: String = "Wrong Password"
 
 var password = "1234"
-var input = "0"
+print("eingabe:")
+var input = readLine()
 
-input = password
 
 if input == password {
     print(accountBeate)

@@ -12,7 +12,7 @@ import Foundation
 //
 //  Created by Kai Becker on 24.06.24.
 
-/* Aufgabe 1 - Nutzerprofil */
+// Aufgabe 1 - Nutzerprofil //
 
 let firstName: String = "Beate"
 var lastName: String = "Beispiel"

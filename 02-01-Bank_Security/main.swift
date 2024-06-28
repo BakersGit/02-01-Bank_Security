@@ -135,4 +135,26 @@ if input == password {
 }
 
 
+print(messageCombined2)
 
+var password2 = "5678"
+print("Insert Password:")
+var input2 = readLine()
+
+
+if input2 == password2 {
+    print(accountMax)
+} else {
+    print(wrongPassword2)
+}
+
+var password2 = "5678"
+print("Insert Password:")
+var input2 = readLine()
+
+
+if input2 == password2 {
+    print(accountMax)
+} else {
+    print(wrongPassword2)
+}

@@ -42,13 +42,9 @@ var Currency2: String = "€"
 var amountIn€2: Double = 500
 
 
-var Header2: String = """
-------------------------------------
-Action: Withdraw
-------------------------------------
-"""
-
 var accountMax = """
+------------------------------------
+Last Action: Withdraw
 
 Name: \(Name2)
 
@@ -56,11 +52,25 @@ Bank: \(nameOfInstitution2),\(locationOfInstitution2)
 BankID: \(accountNumber2)
 IBAN: \(ibanCode2)
 
-Amount: \(amountIn€2)
+Withdraw: \(amountIn€2)
 
-Intention: For upcoming Abroad-Traveling preperation-
-here is my contribution to the adventure fund,
-so that we can create an unforgetable experience!
+New Account Balance: \(accountBalance2 -= amountIn€2)
 """
 
-var messageCombined2 = Header2 + accountMax
+var Header2: String = """
+------------------------------------
+Action: Withdraw
+------------------------------------
+"""
+
+var messageCombined2 = accountMax + Header2
+
+
+var wrongPassword2: String = "Wrong Password - 3 Tries Remaining"
+
+
+if input2 == password2 {
+    print(messageCombined2)
+} else {
+    print(wrongPassword2)
+}

@@ -108,36 +108,15 @@ print("Anzahl der Buchstaben: \(enCryptedMessage.count)")
 
 // Aufgabe  4.4.1.3
 
+// Lösungsansatz 1
+
 print(enCryptedMessage.replacing(nameOfInstitution, with: "TestTest"))
 
+// Lösungsansatz 2 mit Milan
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+let enCryptedCheck: String = """
+Contains a Iban-Number: \(accountBeate.contains(ibanCode))
+"""
+print(enCryptedCheck)
 
 

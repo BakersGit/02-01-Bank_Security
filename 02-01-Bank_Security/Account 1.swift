@@ -60,6 +60,9 @@ Encrypted: No
 // Aufgabe 4.1.2
 
 var accountBeate = """
+
+Information - Transaction
+
 Name: \(lastName)
 
 Bank: \(nameOfInstitution),\(locationOfInstitution)
@@ -71,7 +74,11 @@ Amount: \(amountIn€)
 Intention: For upcoming Abroad-Traveling preperation-
 here is my contribution to the adventure fund,
 so that we can create an unforgetable experience!
+
+
 """
+
+
 
 // Aufgabe 4.1.3
 

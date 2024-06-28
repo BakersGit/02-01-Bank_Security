@@ -121,10 +121,18 @@ print(enCryptedCheck)
 
 // Bonus
 
-var wrongPassword: String = "Wrong Password"
+var wrongPassword: String = """
 
+Wrong Password
+
+"""
+/*
 var password = "1234"
-print("eingabe:")
+print("""
+
+Please Insert Pincode for Permission:
+
+""")
 var input = readLine()
 
 
@@ -133,9 +141,34 @@ if input == password {
 } else {
     print(wrongPassword)
 }
+*/
+
+var withdrawAmount = "500"
+print("""
+
+----------------------------------
+
+Amount of Withdraw:
+
+""")
+var input3 = readLine()
+
+
+if input3 == withdrawAmount {
+    print("")
+} else {
+    print("")
+}
+
 
 var password2 = "5678"
-print("eingabe:")
+print("""
+
+----------------------------------
+
+Please Insert your PinCode for Permission:
+
+""")
 var input2 = readLine()
 
 

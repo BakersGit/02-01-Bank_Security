@@ -37,31 +37,39 @@ var pinCode2: UInt = 5678
 var accountFrozen2: Bool = false
 var accountBalance2: Double = 1500.00
 
+// Bankprozess - Geld abheben
 
 var Currency2: String = "€"
 var amountIn€2: Double = 500
-
+var dateOfWithdraw: String = "28.06.2024 - 13:48 pm"
 
 var accountMax = """
+
 ------------------------------------
-Last Action: Withdraw
+
+Informations - Withdraw
 
 Name: \(Name2)
-
 Bank: \(nameOfInstitution2),\(locationOfInstitution2)
 BankID: \(accountNumber2)
 IBAN: \(ibanCode2)
 
-Withdraw: \(amountIn€2)
+Date of Withdraw: \(dateOfWithdraw)
+Withdraw-Amount: \(amountIn€2)
 
-New Account Balance: \(accountBalance2 -= amountIn€2)
+Old Account Balance: \(accountBalance2)
+New Account Balance: \(accountBalance2 - amountIn€2)
+
 """
+
+
 
 var Header2: String = """
+
 ------------------------------------
 Action: Withdraw
-------------------------------------
+
 """
 
-var messageCombined2 = accountMax + Header2
+var messageCombined2 = Header2 + accountMax
 

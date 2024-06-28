@@ -119,4 +119,20 @@ Contains a Iban-Number: \(accountBeate.contains(ibanCode))
 """
 print(enCryptedCheck)
 
+// Bonus
+
+var wrongPassword: String = "Wrong Password"
+
+var password = "1234"
+var input = "0"
+
+input = password
+
+if input == password {
+    print(accountBeate)
+} else {
+    print(wrongPassword)
+}
+
+
 

@@ -65,12 +65,3 @@ Action: Withdraw
 
 var messageCombined2 = accountMax + Header2
 
-
-var wrongPassword2: String = "Wrong Password - 3 Tries Remaining"
-
-
-if input2 == password2 {
-    print(messageCombined2)
-} else {
-    print(wrongPassword2)
-}

@@ -153,7 +153,6 @@ Amount of Withdraw:
 """)
 var input3 = readLine()
 
-
 if input3 == withdrawAmount {
     print("")
 } else {
@@ -164,7 +163,7 @@ if input3 == withdrawAmount {
 var password2 = "5678"
 print("""
 
-----------------------------------
+------------------------------------
 
 Please Insert your PinCode for Permission:
 
@@ -177,3 +176,6 @@ if input2 == password2 {
 } else {
     print(wrongPassword)
 }
+
+
+

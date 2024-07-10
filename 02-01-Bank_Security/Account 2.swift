@@ -67,6 +67,7 @@ New Account Balance: \(accountBalance2 - amountIn€2)
 var Header2: String = """
 
 ------------------------------------
+
 Action: Withdraw
 
 """
